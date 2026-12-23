@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Roy Subagya Santoso — Backend, Fullstack, QA" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=680&lines=Backend+%2F+Fullstack+Developer;NestJS+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+PostgreSQL;QA-minded+%E2%80%94+259+test+case+terdokumentasi;Terbuka+magang+berbayar+%C2%B7+full-time+%C2%B7+freelance" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=680&lines=Backend+%2F+Fullstack+Developer;Frontend+%C2%B7+Next.js+%C2%B7+React+%C2%B7+Tailwind;QA-minded+%E2%80%94+259+test+case+terdokumentasi;Terbuka+magang+berbayar+%C2%B7+full-time+%C2%B7+freelance" alt="Typing SVG"/>
 
 <p>
   <a href="https://www.linkedin.com/in/roy-subagya-santoso-08a1ba436/"><img src="https://img.shields.io/badge/LinkedIn-Roy%20Subagya%20Santoso-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -22,7 +22,7 @@
 
 ## Tentang Saya
 
-Saya **Roy Subagya Santoso**, Backend / Fullstack Developer berbasis Jakarta / Bandung dan mahasiswa S1 Rekayasa Perangkat Lunak UPI (IPK 3,50) dengan keunggulan di QA. Backend e-commerce Qusilla di PT Sukses Berkah Indonesia (NestJS, Prisma, PostgreSQL) menjadi pekerjaan terakhir saya; sebelumnya saya magang frontend di Telkom Test House dan CV. Sawargi Jaya, serta menjadi QA Owner capstone Asah 2026 dengan 259 test case terdokumentasi. Di luar itu saya menjalankan Ry.Universe_80 dan toko Noxis By Be.January di lima marketplace. Ringkasnya: saya membangun backend yang rapi, mengujinya secara sistematis, dan mendokumentasikan buktinya sebelum mengklaim selesai.
+Saya **Roy Subagya Santoso**, Backend / Fullstack Developer berbasis Jakarta / Bandung dan mahasiswa S1 Rekayasa Perangkat Lunak UPI (IPK 3,50) dengan keunggulan di QA. Di sisi backend saya membangun REST API e-commerce Qusilla di PT Sukses Berkah Indonesia (NestJS, Prisma, PostgreSQL) sebagai pekerjaan terakhir; di sisi frontend saya berpengalaman lewat magang di Telkom Test House dan CV. Sawargi Jaya, membangun antarmuka responsif yang terhubung ke REST API. Saya juga menjadi QA Owner capstone Asah 2026 dengan 259 test case terdokumentasi, dan di luar itu menjalankan Ry.Universe_80 serta toko Noxis By Be.January di lima marketplace. Ringkasnya: saya membangun backend yang rapi, antarmuka yang bersih, mengujinya secara sistematis, dan mendokumentasikan buktinya sebelum mengklaim selesai.
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
@@ -69,11 +69,17 @@ Project utama saya adalah [web](https://github.com/slandersh/web) — Ry.Univers
 </tr>
 </table>
 
+<div align="center">
+
+<img src="https://ghchart.rshah.org/ffffff/slandersh" alt="Contribution Calendar"/>
+
+</div>
+
 <img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Freelance & Kontak
 
-Saya menerima proyek freelance async untuk landing page, company profile, undangan/template digital, QA manual per proyek, serta setup dan perapihan toko marketplace — dengan scope tertulis di awal. Saya juga terbuka untuk magang berbayar dan posisi full-time junior di Jabodetabek, Bandung, atau remote.
+Saya menerima proyek freelance async untuk landing page, company profile, undangan/template digital, QA manual per proyek, pengolahan data (Excel/Sheets, pembersihan dan perapihan data), serta setup dan perapihan toko marketplace — dengan scope tertulis di awal. Saya juga terbuka untuk magang berbayar dan posisi full-time junior di Jabodetabek, Bandung, atau remote.
 
 <div align="center">
 
