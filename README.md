@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1b27&height=180&section=header&text=Roy%20Subagya%20Santoso&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Roy Subagya Santoso"/>
+<img src="assets/banner.svg" alt="Roy Subagya Santoso — Backend, Fullstack, QA" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=680&lines=Backend+%2F+Fullstack+Developer;NestJS+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+PostgreSQL;QA-minded+%E2%80%94+259+test+case+terdokumentasi;Terbuka+magang+berbayar+%C2%B7+full-time+%C2%B7+freelance" alt="Typing SVG"/>
 
@@ -8,7 +8,12 @@
   <a href="https://www.linkedin.com/in/roy-subagya-santoso-08a1ba436/"><img src="https://img.shields.io/badge/LinkedIn-Roy%20Subagya%20Santoso-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.ry-universe.my.id/"><img src="https://img.shields.io/badge/Website-ry--universe.my.id-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Website"/></a>
   <a href="mailto:roysubagya01@gmail.com"><img src="https://img.shields.io/badge/Email-roysubagya01%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=slandersh&style=for-the-badge&color=000000&label=Profile+Views" alt="Profile Views"/>
+</p>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=slandersh&style=flat-square&color=000000&label=Profile+Views" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/slandersh?style=flat-square&color=000000&label=Followers" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/slandersh?style=flat-square&color=000000&label=Stars" alt="Stars"/>
 </p>
 
 <p>
@@ -26,7 +31,7 @@
 
 </div>
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Tentang Saya
 
@@ -34,7 +39,7 @@
 |---|---|
 | Backend / Fullstack Developer berbasis **Jakarta / Bandung** dengan keunggulan **QA**. Terbiasa membangun REST API e-commerce, menguji fitur secara sistematis, dan mendokumentasikan bukti sebelum mengklaim selesai.<br><br>Pengalaman terakhir: backend **Qusilla** di PT Sukses Berkah Indonesia (NestJS, Prisma, PostgreSQL), frontend di Telkom Test House dan CV. Sawargi Jaya, serta **QA Owner** capstone Asah 2026. Di luar itu menjalankan **Ry.Universe_80** dan toko **Noxis By Be.January** di lima marketplace. | 🎓 **Pendidikan:** S1 Rekayasa Perangkat Lunak, UPI — IPK **3,50/4,00**<br>📍 **Basis:** Jakarta / Bandung, Indonesia<br>🧭 **Fokus:** Backend · Fullstack · QA<br>🛠️ **Stack inti:** NestJS · TypeScript · Next.js · PostgreSQL<br>🧪 **Bukti QA:** 259 test case (238 PASS · 9 FAIL · 12 OPEN)<br>🌐 **Live:** [ry-universe.my.id](https://www.ry-universe.my.id/)<br>🟢 **Status:** terbuka magang berbayar, full-time junior, freelance<br>🗺️ **Area:** Jabodetabek · Bandung · remote |
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Skill Matrix
 
@@ -68,7 +73,7 @@ Level ditulis jujur berdasarkan pengalaman proyek dan magang — **Kuat** = dipa
 
 </div>
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Perjalanan
 
@@ -90,7 +95,7 @@ timeline
 | Sep–Des 2025 | Frontend Developer (Project) | CV. Sawargi Jaya, Cimahi | Pengembangan antarmuka web proyek |
 | 2023–sekarang | Mahasiswa S1 RPL | Universitas Pendidikan Indonesia | IPK 3,50/4,00 |
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Monitoring Project
 
@@ -100,10 +105,24 @@ timeline
 <img src="https://img.shields.io/github/last-commit/slandersh/web?style=for-the-badge&color=000000&label=commit+terakhir+web" alt="Last Commit web"/>
 <img src="https://img.shields.io/github/repo-size/slandersh/web?style=for-the-badge&color=000000&label=ukuran+repo+web" alt="Repo Size web"/>
 
-<br/><br/>
+</div>
+
+<table>
+<tr>
+<td valign="top" width="50%">
 
 <a href="https://github.com/slandersh/web"><img src="https://github-readme-stats.vercel.app/api/pin/?username=slandersh&repo=web&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="web"/></a>
+
+</td>
+<td valign="top" width="50%">
+
 <a href="https://github.com/slandersh/Website_portfolio-roy"><img src="https://github-readme-stats.vercel.app/api/pin/?username=slandersh&repo=Website_portfolio-roy&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Website_portfolio-roy"/></a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
 
 <a href="https://github.com/slandersh/Grettings_to_someone"><img src="https://github-readme-stats.vercel.app/api/pin/?username=slandersh&repo=Grettings_to_someone&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Grettings_to_someone"/></a>
 
@@ -135,7 +154,7 @@ Sembilan project yang sama tampil selaras di tiga akun GitHub saya. Badge di baw
 
 </details>
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Fokus & Pencapaian
 
@@ -159,16 +178,28 @@ Sembilan project yang sama tampil selaras di tiga akun GitHub saya. Badge di baw
 - 🌱 **Sedang belajar:** arsitektur backend modular, pengujian API, dan otomasi operasional marketplace
 - ⚡ **Cara kerja:** bukti terukur sebelum klaim selesai — test case, screenshot, dan verifikasi live
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## GitHub Analytics
 
-<div align="center">
+<table>
+<tr>
+<td valign="top" width="50%">
 
 <img src="https://github-readme-stats.vercel.app/api?username=slandersh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9" alt="GitHub Stats"/>
+
+</td>
+<td valign="top" width="50%">
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=slandersh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Top Languages"/>
 
+</td>
+</tr>
+</table>
+
 <br/>
+
+<div align="center">
 
 <img src="https://streak-stats.demolab.com?user=slandersh&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak"/>
 
@@ -178,7 +209,7 @@ Sembilan project yang sama tampil selaras di tiga akun GitHub saya. Badge di baw
 
 </div>
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Layanan Freelance
 
@@ -192,7 +223,7 @@ Bisa dikerjakan async di sela pekerjaan tetap, dengan scope tertulis di awal.
 | 🧪 QA manual per proyek | Test case, eksekusi pengujian, dan laporan bug terdokumentasi |
 | 🛒 Setup & rapikan toko marketplace | Listing, harga bertingkat, dan operasional toko |
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Kontak
 
