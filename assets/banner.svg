@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Roy Subagya Santoso — Backend, Fullstack, QA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="1" stop-color="#1a1b27"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#dots)"/>
+  <circle cx="1080" cy="40" r="150" fill="#ffffff" fill-opacity="0.04"/>
+  <circle cx="90" cy="290" r="130" fill="#ffffff" fill-opacity="0.03"/>
+  <rect x="60" y="252" width="1080" height="1.5" fill="url(#line)"/>
+  <rect x="60" y="44" width="52" height="4" rx="2" fill="#ffffff"/>
+  <text x="60" y="96" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4" fill="#8b949e">BACKEND · FULLSTACK · QA</text>
+  <text x="58" y="152" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Roy Subagya Santoso</text>
+  <text x="60" y="188" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#c9d1d9">Backend yang rapi, teruji, dan terdokumentasi.</text>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">
+    <path d="M730 222 l6 6 l11 -12" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="758" y="230" fill="#c9d1d9">259 test case terdokumentasi</text>
+    <path d="M730 250 l6 6 l11 -12" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="758" y="258" fill="#c9d1d9">238 PASS · 9 FAIL · 12 OPEN</text>
+  </g>
+  <rect x="1018" y="238" width="10" height="20" fill="#ffffff">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+  <!-- API nodes -->
+  <g stroke="#8b949e" stroke-opacity="0.55" stroke-width="1.5">
+    <path d="M940 96 L990 70 L1040 96" fill="none"/>
+    <path d="M990 70 L990 130" fill="none"/>
+    <path d="M940 96 L990 130 L1040 96" fill="none"/>
+  </g>
+  <g fill="#0d1117" stroke="#ffffff" stroke-width="1.6">
+    <circle cx="940" cy="96" r="7"/>
+    <circle cx="1040" cy="96" r="7"/>
+    <circle cx="990" cy="70" r="7"/>
+    <circle cx="990" cy="130" r="7"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="940" cy="96" r="2.4"/>
+    <circle cx="1040" cy="96" r="2.4"/>
+    <circle cx="990" cy="70" r="2.4"/>
+    <circle cx="990" cy="130" r="2.4"/>
+  </g>
+  <text x="60" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#8b949e">JAKARTA / BANDUNG · NESTJS · TYPESCRIPT · NEXT.JS · POSTGRESQL</text>
+</svg>
